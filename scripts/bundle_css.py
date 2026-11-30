@@ -27,8 +27,6 @@ SOURCES = (
 URL_PATTERN = re.compile(r"url\((?P<quote>['\"]?)(?P<url>[^)'\"]+)(?P=quote)\)")
 LEGACY_CRITICAL_CSS = """
 @font-face{font-family:"Departure Mono";src:url("/assets/fonts/DepartureMono-Regular.woff2?v={version}") format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Inter";src:url("/assets/fonts/inter-latin-400.woff2?v={version}") format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Inter";src:url("/assets/fonts/inter-latin-700.woff2?v={version}") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 html{box-sizing:border-box;text-size-adjust:100%}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#fff;color:#111;font-family:"Inter",Arial,sans-serif;line-height:1.5}

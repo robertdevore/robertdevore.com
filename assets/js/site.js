@@ -139,7 +139,7 @@
     button.addEventListener("click", function () { navigator.clipboard.writeText(pre.textContent).then(function () { button.textContent = "Copied"; status.textContent = "Code copied to clipboard"; setTimeout(function () { button.textContent = "Copy"; }, 1800); }); });
   });
 
-  if (window.ScrambleDecode && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  function prepareMonoDecode() {
     var monoRuns = [];
     var monoWalker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
       acceptNode: function (node) {
@@ -188,6 +188,16 @@
     } else {
       monoRuns.forEach(runMonoDecode);
     }
+  }
+
+  if (window.ScrambleDecode && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    window.addEventListener("load", function () {
+      if ("requestIdleCallback" in window) {
+        window.requestIdleCallback(prepareMonoDecode);
+      } else {
+        window.setTimeout(prepareMonoDecode, 0);
+      }
+    }, { once: true });
   }
 
   var contactForm = document.querySelector("[data-contact-form]");
