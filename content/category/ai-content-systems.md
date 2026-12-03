@@ -3,7 +3,7 @@ title: "AI & Content Systems"
 description: "Writing filed under AI & Content Systems."
 custom_url: "ai-content-systems"
 author: "Robert DeVore"
-date: "2025-05-27"
+date: "2026-11-19"
 canonical: "https://robertdevore.com/category/ai-content-systems/"
 template: "archive"
 nav_hide: true
@@ -11,6 +11,10 @@ nav_hide: true
 
 ## Articles
 
+- 2026-11-19 [Jidoka and the Future of Autonomous Software Factories](/jidoka-and-the-future-of-autonomous-software-factories/)
+- 2026-11-13 [Accountability for Agentic Workflows, and the Kujo tooling that makes it possible](/accountability-for-agentic-workflows/)
+- 2026-08-31 [The Jidoka Files, and the machine that knew when to stop](/the-jidoka-files-and-the-machine-that-knew-when-to-stop/)
+- 2026-08-19 [Jidoka for AI Development](/jidoka-for-ai-development/)
 - 2025-05-27 [How to build a content engine that scales with you](/how-to-build-a-content-engine-that-scales-with-you/)
 - 2025-05-26 [Tools and Workflows for Formatting, Visuals, and Citations](/tools-and-workflows-for-formatting-visuals-and-citations/)
 - 2025-05-25 [How to edit AI content so it feels clean, not robotic](/how-to-edit-ai-content-so-it-feels-clean-not-robotic/)

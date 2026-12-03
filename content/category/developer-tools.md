@@ -3,7 +3,7 @@ title: "Developer Tools"
 description: "Writing filed under Developer Tools."
 custom_url: "developer-tools"
 author: "Robert DeVore"
-date: "2025-07-03"
+date: "2026-10-23"
 canonical: "https://robertdevore.com/category/developer-tools/"
 template: "archive"
 nav_hide: true
@@ -11,6 +11,10 @@ nav_hide: true
 
 ## Articles
 
+- 2026-10-23 [52 Releases Later: Lessons From a Node.js Security Update](/52-releases-later-lessons-from-a-node-js-security-update/)
+- 2026-09-14 [7 New Kujo Helpers for Safer AI-Assisted Development](/7-new-kujo-helpers-for-safer-ai-assisted-development/)
+- 2026-09-03 [SearchBridge: One Contract for Search, Analytics & Performance Data](/searchbridge-one-contract-for-search-analytics-and-performance-data/)
+- 2026-08-23 [Top 7 Ways Kujo Enhances AI-Assisted Development](/top-7-ways-kujo-enhances-ai-assisted-development/)
 - 2025-07-03 [Zero Cool CLI – A Hacker’s Terminal from 1995](/zero-cool-cli-a-hackers-terminal-from-1995/)
 - 2025-06-19 [Complete Beginner’s Guide: Building a Python URL Checker for Google Sheets](/complete-beginners-guide-building-a-python-url-checker-for-google-sheets/)
 - 2025-06-09 [I Built a Python Stego-Cipher Tool (And You Can Have It)](/i-built-a-python-stego-cipher-tool-and-you-can-have-it/)

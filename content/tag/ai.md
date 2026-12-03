@@ -3,7 +3,7 @@ title: "AI"
 description: "Writing filed under AI."
 custom_url: "ai"
 author: "Robert DeVore"
-date: "2025-05-27"
+date: "2026-11-19"
 canonical: "https://robertdevore.com/tag/ai/"
 template: "archive"
 nav_hide: true
@@ -11,6 +11,13 @@ nav_hide: true
 
 ## Articles
 
+- 2026-11-19 [Jidoka and the Future of Autonomous Software Factories](/jidoka-and-the-future-of-autonomous-software-factories/)
+- 2026-11-13 [Accountability for Agentic Workflows, and the Kujo tooling that makes it possible](/accountability-for-agentic-workflows/)
+- 2026-09-14 [7 New Kujo Helpers for Safer AI-Assisted Development](/7-new-kujo-helpers-for-safer-ai-assisted-development/)
+- 2026-09-03 [SearchBridge: One Contract for Search, Analytics & Performance Data](/searchbridge-one-contract-for-search-analytics-and-performance-data/)
+- 2026-08-31 [The Jidoka Files, and the machine that knew when to stop](/the-jidoka-files-and-the-machine-that-knew-when-to-stop/)
+- 2026-08-23 [Top 7 Ways Kujo Enhances AI-Assisted Development](/top-7-ways-kujo-enhances-ai-assisted-development/)
+- 2026-08-19 [Jidoka for AI Development](/jidoka-for-ai-development/)
 - 2025-05-27 [How to build a content engine that scales with you](/how-to-build-a-content-engine-that-scales-with-you/)
 - 2025-05-26 [Tools and Workflows for Formatting, Visuals, and Citations](/tools-and-workflows-for-formatting-visuals-and-citations/)
 - 2025-05-25 [How to edit AI content so it feels clean, not robotic](/how-to-edit-ai-content-so-it-feels-clean-not-robotic/)
