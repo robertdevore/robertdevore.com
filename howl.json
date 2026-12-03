@@ -106,6 +106,25 @@
       "show_url": false
     },
     {
+      "id": "52-releases-later-lessons-from-a-node-js-security-update",
+      "title": "52 Releases Later: Lessons From a Node.js Security …",
+      "tagline": "The latest Node.js security updates sent me through 63 repositories across Kujo and my …",
+      "file": "content/posts/52-releases-later-lessons-from-a-node-js-security-update.md",
+      "language": "markdown",
+      "concepts": [
+        "Developer Tools",
+        "Engineering"
+      ],
+      "caption": "52 Releases Later: Lessons From a Node.js Security Update: The latest Node.js security updates sent me through 63 repositories across Kujo and my related projects.",
+      "cta": "Read more on RobertDeVore.com.",
+      "url": "https://robertdevore.com/52-releases-later-lessons-from-a-node-js-security-update/",
+      "variant": "social",
+      "label": "DEVELOPER TOOLS",
+      "background_image": "assets/art/signal-a-1920.webp",
+      "font_file": "assets/fonts/DepartureMono-Regular.woff2",
+      "show_url": false
+    },
+    {
       "id": "7-days-full-time-wp-dispensary",
       "title": "7 days full time at WP Dispensary",
       "tagline": "There's now been 7 days in the books for me working full time on WP Dispensary and I want …",
@@ -126,6 +145,26 @@
       "show_url": false
     },
     {
+      "id": "7-new-kujo-helpers-for-safer-ai-assisted-development",
+      "title": "7 New Kujo Helpers for Safer AI-Assisted …",
+      "tagline": "A few weeks ago I wrote about seven ways Kujo improves AI-assisted development.",
+      "file": "content/posts/7-new-kujo-helpers-for-safer-ai-assisted-development.md",
+      "language": "markdown",
+      "concepts": [
+        "Developer Tools",
+        "AI",
+        "Engineering"
+      ],
+      "caption": "7 New Kujo Helpers for Safer AI-Assisted Development: A few weeks ago I wrote about seven ways Kujo improves AI-assisted development.",
+      "cta": "Read more on RobertDeVore.com.",
+      "url": "https://robertdevore.com/7-new-kujo-helpers-for-safer-ai-assisted-development/",
+      "variant": "social",
+      "label": "DEVELOPER TOOLS",
+      "background_image": "assets/art/signal-a-1920.webp",
+      "font_file": "assets/fonts/DepartureMono-Regular.woff2",
+      "show_url": false
+    },
+    {
       "id": "about",
       "title": "Robert DeVore — Software Engineer & Security Researcher",
       "tagline": "Meet Robert DeVore: software engineer, security researcher, and open-source developer with …",
@@ -140,6 +179,26 @@
       "url": "https://robertdevore.com/about/",
       "variant": "social",
       "label": "PROFILE",
+      "background_image": "assets/art/signal-a-1920.webp",
+      "font_file": "assets/fonts/DepartureMono-Regular.woff2",
+      "show_url": false
+    },
+    {
+      "id": "accountability-for-agentic-workflows",
+      "title": "Accountability for Agentic Workflows, and the Kujo …",
+      "tagline": "There's a problem with autonomous AI agents that gets worse the longer you let them work.",
+      "file": "content/posts/accountability-for-agentic-workflows.md",
+      "language": "markdown",
+      "concepts": [
+        "AI & Content Systems",
+        "AI",
+        "Engineering"
+      ],
+      "caption": "Accountability for Agentic Workflows, and the Kujo tooling that makes it possible: There's a problem with autonomous AI agents that gets worse the longer you let them work.",
+      "cta": "Read more on RobertDeVore.com.",
+      "url": "https://robertdevore.com/accountability-for-agentic-workflows/",
+      "variant": "social",
+      "label": "AI & CONTENT SYSTEMS",
       "background_image": "assets/art/signal-a-1920.webp",
       "font_file": "assets/fonts/DepartureMono-Regular.woff2",
       "show_url": false
@@ -252,6 +311,24 @@
       "variant": "social",
       "label": "WRITING ARCHIVE",
       "background_image": "assets/art/signal-b-1920.webp",
+      "font_file": "assets/fonts/DepartureMono-Regular.woff2",
+      "show_url": false
+    },
+    {
+      "id": "writing-page-13",
+      "title": "Writing — Page 13",
+      "tagline": "Software systems, developer tools, AI workflows, open source, and the …",
+      "file": "templates/page-blog.html",
+      "language": "html",
+      "concepts": [
+        "writing archive"
+      ],
+      "caption": "Writing — Page 13: Software systems, developer tools, AI workflows, open source, and the web-development archive",
+      "cta": "Read more on RobertDeVore.com.",
+      "url": "https://robertdevore.com/blog/page/13/",
+      "variant": "social",
+      "label": "WRITING ARCHIVE",
+      "background_image": "assets/art/signal-c-1920.webp",
       "font_file": "assets/fonts/DepartureMono-Regular.woff2",
       "show_url": false
     },
@@ -2304,6 +2381,46 @@
       "show_url": false
     },
     {
+      "id": "jidoka-and-the-future-of-autonomous-software-factories",
+      "title": "Jidoka and the Future of Autonomous Software Factories",
+      "tagline": "Why the next generation of software factories needs to know when to stop.",
+      "file": "content/posts/jidoka-and-the-future-of-autonomous-software-factories.md",
+      "language": "markdown",
+      "concepts": [
+        "AI & Content Systems",
+        "AI",
+        "Engineering"
+      ],
+      "caption": "Jidoka and the Future of Autonomous Software Factories: Why the next generation of software factories needs to know when to stop.",
+      "cta": "Read more on RobertDeVore.com.",
+      "url": "https://robertdevore.com/jidoka-and-the-future-of-autonomous-software-factories/",
+      "variant": "social",
+      "label": "AI & CONTENT SYSTEMS",
+      "background_image": "assets/art/signal-a-1920.webp",
+      "font_file": "assets/fonts/DepartureMono-Regular.woff2",
+      "show_url": false
+    },
+    {
+      "id": "jidoka-for-ai-development",
+      "title": "Jidoka for AI Development",
+      "tagline": "The more capable AI agents become, the more important it is to build systems that …",
+      "file": "content/posts/jidoka-for-ai-development.md",
+      "language": "markdown",
+      "concepts": [
+        "AI & Content Systems",
+        "AI",
+        "Engineering"
+      ],
+      "caption": "Jidoka for AI Development: The more capable AI agents become, the more important it is to build systems that understand when an agent should keep working and when it should stop.",
+      "cta": "Read more on RobertDeVore.com.",
+      "url": "https://robertdevore.com/jidoka-for-ai-development/",
+      "variant": "social",
+      "label": "AI & CONTENT SYSTEMS",
+      "background_image": "assets/art/signal-a-1920.webp",
+      "font_file": "assets/fonts/DepartureMono-Regular.woff2",
+      "show_url": false
+    },
+    {
       "id": "kevin-michael-geary-a-hidden-history-of-hate-racism-and-bigotry",
       "title": "Kevin Michael Geary: A Hidden History of Hate, Racism, and …",
       "tagline": "⚠ Content Warning: This article contains archived examples of racism, sexism, ableism, …",
@@ -2704,6 +2821,26 @@
       "show_url": false
     },
     {
+      "id": "searchbridge-one-contract-for-search-analytics-and-performance-data",
+      "title": "SearchBridge: One Contract for Search, Analytics & …",
+      "tagline": "What if every search, analytics, backlink, performance, and indexing provider ...",
+      "file": "content/posts/searchbridge-one-contract-for-search-analytics-and-performance-data.md",
+      "language": "markdown",
+      "concepts": [
+        "Developer Tools",
+        "AI",
+        "Engineering"
+      ],
+      "caption": "SearchBridge: One Contract for Search, Analytics & Performance Data: What if every search, analytics, backlink, performance, and indexing provider ...",
+      "cta": "Read more on RobertDeVore.com.",
+      "url": "https://robertdevore.com/searchbridge-one-contract-for-search-analytics-and-performance-data/",
+      "variant": "social",
+      "label": "DEVELOPER TOOLS",
+      "background_image": "assets/art/signal-a-1920.webp",
+      "font_file": "assets/fonts/DepartureMono-Regular.woff2",
+      "show_url": false
+    },
+    {
       "id": "set-featured-images-programatically-wordpress",
       "title": "Set Featured Images Programmatically in WordPress",
       "tagline": "Recently, I found myself needing to auto-set 300+ featured images for a customers …",
@@ -2971,6 +3108,26 @@
       "show_url": false
     },
     {
+      "id": "the-jidoka-files-and-the-machine-that-knew-when-to-stop",
+      "title": "The Jidoka Files, and the machine that knew when to stop",
+      "tagline": "Before Toyota built cars, it built looms.",
+      "file": "content/posts/the-jidoka-files-and-the-machine-that-knew-when-to-stop.md",
+      "language": "markdown",
+      "concepts": [
+        "AI & Content Systems",
+        "AI",
+        "Engineering"
+      ],
+      "caption": "The Jidoka Files, and the machine that knew when to stop: Before Toyota built cars, it built looms.",
+      "cta": "Read more on RobertDeVore.com.",
+      "url": "https://robertdevore.com/the-jidoka-files-and-the-machine-that-knew-when-to-stop/",
+      "variant": "social",
+      "label": "AI & CONTENT SYSTEMS",
+      "background_image": "assets/art/signal-a-1920.webp",
+      "font_file": "assets/fonts/DepartureMono-Regular.woff2",
+      "show_url": false
+    },
+    {
       "id": "the-past-present-and-future-of-wp-dispensary",
       "title": "The past, present and future of WP Dispensary",
       "tagline": "It’s been nearly 7 years since I first released WP Dispensary 😲 On November 26th, 2015 I …",
@@ -3004,6 +3161,26 @@
       "url": "https://robertdevore.com/tools-and-workflows-for-formatting-visuals-and-citations/",
       "variant": "social",
       "label": "AI & CONTENT SYSTEMS",
+      "background_image": "assets/art/signal-a-1920.webp",
+      "font_file": "assets/fonts/DepartureMono-Regular.woff2",
+      "show_url": false
+    },
+    {
+      "id": "top-7-ways-kujo-enhances-ai-assisted-development",
+      "title": "Top 7 Ways Kujo Enhances AI-Assisted Development",
+      "tagline": "Kujo is the programming language for AI-native software: built in Rust, VM-first, and …",
+      "file": "content/posts/top-7-ways-kujo-enhances-ai-assisted-development.md",
+      "language": "markdown",
+      "concepts": [
+        "Developer Tools",
+        "AI",
+        "Engineering"
+      ],
+      "caption": "Top 7 Ways Kujo Enhances AI-Assisted Development: Kujo is the programming language for AI-native software: built in Rust, VM-first, and designed so that both the developer (you) and their (your) AI agents can work with it deterministically.",
+      "cta": "Read more on RobertDeVore.com.",
+      "url": "https://robertdevore.com/top-7-ways-kujo-enhances-ai-assisted-development/",
+      "variant": "social",
+      "label": "DEVELOPER TOOLS",
       "background_image": "assets/art/signal-a-1920.webp",
       "font_file": "assets/fonts/DepartureMono-Regular.woff2",
       "show_url": false
